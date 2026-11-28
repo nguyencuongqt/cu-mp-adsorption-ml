@@ -1,0 +1,7 @@
+study,reference,Ce_ug_L,q_field_ug_g,q_turner_ug_g,ratio_field_to_turner,extrapolated_above_11_ug_L
+Ling_2026,"(Ling et al., 2026) residential area",20.0,17.137,1.2806177916768238,13.381822516740957,True
+Ling_2026,"(Ling et al., 2026) agricultural area",19.0,17.928,1.2140933510120306,14.766574567808789,True
+Ling_2026,"(Ling et al., 2026) mining area",21.0,27.997999999999998,1.347275468851242,20.781199277585426,True
+Ta_Babel_2023,"(Ta & Babel, 2023b) Samut Prakan rainy season",5.0,14.3,0.3028845635871763,47.21270648672121,False
+Ta_Babel_2020,"(Ta & Babel, 2020a)",5.0,14.5,0.3028845635871763,47.87302405996206,False
+Ta_Babel_2023,"(Ta & Babel, 2023b) Ang Thong rainy season",10.0,34.99,0.6227996154093293,56.18179448778746,False

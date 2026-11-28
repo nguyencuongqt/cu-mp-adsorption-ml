@@ -1,0 +1,13 @@
+case,source,Ce_case,Ce_ug_L,q_ug_g,flux,MP_flux_kt_yr,M_kg_yr,dissolved_Cu_kg_yr,pct_of_dissolved
+max_supporting_study_mean,"(Li et al., 2026)",world_average,1.4806218,41.99,low,6.1,256.139,55391542.15979999,0.0004624153616468382
+max_supporting_study_mean,"(Li et al., 2026)",world_average,1.4806218,41.99,central,53.0,2225.47,55391542.15979999,0.004017707240538102
+max_supporting_study_mean,"(Li et al., 2026)",world_average,1.4806218,41.99,high,500.0,20995.0,55391542.15979999,0.037902898495642476
+max_supporting_single_site,"(Wang et al., 2017)",world_average,1.4806218,500.6,low,6.1,3053.66,55391542.15979999,0.005512863301748206
+max_supporting_single_site,"(Wang et al., 2017)",world_average,1.4806218,500.6,central,53.0,26531.8,55391542.15979999,0.04789864835945164
+max_supporting_single_site,"(Wang et al., 2017)",world_average,1.4806218,500.6,high,500.0,250300.0,55391542.15979999,0.45187404112690227
+max_supporting_study_mean,"(Li et al., 2026)",compilation_median,8.936170213,41.99,low,6.1,256.139,334311063.838543,7.661696776021253e-05
+max_supporting_study_mean,"(Li et al., 2026)",compilation_median,8.936170213,41.99,central,53.0,2225.47,334311063.838543,0.0006656884084084039
+max_supporting_study_mean,"(Li et al., 2026)",compilation_median,8.936170213,41.99,high,500.0,20995.0,334311063.838543,0.006280079324607584
+max_supporting_single_site,"(Wang et al., 2017)",compilation_median,8.936170213,500.6,low,6.1,3053.66,334311063.838543,0.000913418767820014
+max_supporting_single_site,"(Wang et al., 2017)",compilation_median,8.936170213,500.6,central,53.0,26531.8,334311063.838543,0.007936261425321434
+max_supporting_single_site,"(Wang et al., 2017)",compilation_median,8.936170213,500.6,high,500.0,250300.0,334311063.838543,0.07487039080491918

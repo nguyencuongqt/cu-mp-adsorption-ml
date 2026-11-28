@@ -1,0 +1,73 @@
+                                                 quantity     value     se       p   n  M_kg_yr_low_flux  M_kg_yr_central_flux  pct_of_dissolved                                  composition
+                                                   n_boot      2000    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                           n_boot_skipped_missing_polymer       256    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                                            n_lab_studies        32    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                                          n_field_studies         6    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                                         R_gm_fixed_model    0.5691    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                                    Ce_ug_L_world_average     1.481    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                          qe_lab_ug_g_fixed_world_average     3.583    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                        qe_river_ug_g_fixed_world_average     2.039    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                         M_kg_yr_fixed_world_average_p2.5     8.717    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                       M_kg_yr_fixed_world_average_median     37.21    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                        M_kg_yr_fixed_world_average_p97.5     157.6    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+       M_kg_yr_fixed_world_average_width_ratio_p97.5_p2.5     18.08    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                         M_kg_yr_joint_world_average_p2.5     9.013    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                       M_kg_yr_joint_world_average_median      37.5    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                        M_kg_yr_joint_world_average_p97.5       169    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+       M_kg_yr_joint_world_average_width_ratio_p97.5_p2.5     18.75    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                      qe_lab_ug_g_boot_world_average_p2.5    0.5982    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                     qe_lab_ug_g_boot_world_average_p97.5     33.49    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+          qe_lab_ug_g_boot_world_average_ratio_p97.5_p2.5     55.98    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                 qe_river_ug_g_labonly_world_average_p2.5     1.391    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+               qe_river_ug_g_labonly_world_average_median     2.097    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                qe_river_ug_g_labonly_world_average_p97.5     3.371    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+     qe_river_ug_g_labonly_world_average_ratio_p97.5_p2.5     2.424    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                   qe_river_ug_g_joint_world_average_p2.5    0.7469    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                  qe_river_ug_g_joint_world_average_p97.5     4.981    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                      corr_log_qe_lab_log_R_world_average    -0.989    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                               Ce_ug_L_compilation_median     8.936    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                     qe_lab_ug_g_fixed_compilation_median     9.707    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                   qe_river_ug_g_fixed_compilation_median     5.524    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                    M_kg_yr_fixed_compilation_median_p2.5     23.62    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                  M_kg_yr_fixed_compilation_median_median     100.8    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                   M_kg_yr_fixed_compilation_median_p97.5     426.9    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+  M_kg_yr_fixed_compilation_median_width_ratio_p97.5_p2.5     18.08    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                    M_kg_yr_joint_compilation_median_p2.5     24.76    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                  M_kg_yr_joint_compilation_median_median      99.1    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                   M_kg_yr_joint_compilation_median_p97.5     426.7    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+  M_kg_yr_joint_compilation_median_width_ratio_p97.5_p2.5     17.23    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                 qe_lab_ug_g_boot_compilation_median_p2.5     1.968    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                qe_lab_ug_g_boot_compilation_median_p97.5     68.02    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+     qe_lab_ug_g_boot_compilation_median_ratio_p97.5_p2.5     34.57    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+            qe_river_ug_g_labonly_compilation_median_p2.5     4.577    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+          qe_river_ug_g_labonly_compilation_median_median     5.578    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+           qe_river_ug_g_labonly_compilation_median_p97.5     6.934    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+qe_river_ug_g_labonly_compilation_median_ratio_p97.5_p2.5     1.515    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+              qe_river_ug_g_joint_compilation_median_p2.5     2.156    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+             qe_river_ug_g_joint_compilation_median_p97.5     12.67    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                 corr_log_qe_lab_log_R_compilation_median   -0.9957    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                      A2b_slope_logR_on_logCe_study_means   -0.3364 0.2122  0.1881   6               NaN                   NaN               NaN                                          NaN
+                          A2b_slope_logR_on_logCe_records   -0.2811 0.1488 0.08558  13               NaN                   NaN               NaN                                          NaN
+                             A2b_spearman_rho_study_means   -0.8286    NaN 0.04156   6               NaN                   NaN               NaN                                          NaN
+                        A2b_R_from_Ce_trend_world_average     1.164    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                 A2b_qe_river_ug_g_Ce_trend_world_average     4.169    NaN     NaN NaN             25.43                   221               NaN                                          NaN
+                   A2b_R_from_Ce_trend_compilation_median    0.6356    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+            A2b_qe_river_ug_g_Ce_trend_compilation_median      6.17    NaN     NaN NaN             37.64                   327               NaN                                          NaN
+                                    R_new_river_pi95_high     17.71    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                                           R_gm_ci95_high     2.087    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+                         dissolved_Cu_kg_yr_world_average 5.539e+07    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+               A3_M_kg_yr_upper_Rpi_flux500_world_average 3.172e+04    NaN     NaN NaN               NaN                   NaN           0.05727                                          NaN
+        A3_M_kg_yr_upper_jointp97.5_flux500_world_average      2491    NaN     NaN NaN               NaN                   NaN          0.004496                                          NaN
+                     A3_M_kg_yr_joint_p97.5_world_average       169    NaN     NaN NaN               NaN                   NaN         0.0003051                                          NaN
+                    dissolved_Cu_kg_yr_compilation_median 3.343e+08    NaN     NaN NaN               NaN                   NaN               NaN                                          NaN
+          A3_M_kg_yr_upper_Rpi_flux500_compilation_median 8.594e+04    NaN     NaN NaN               NaN                   NaN           0.02571                                          NaN
+   A3_M_kg_yr_upper_jointp97.5_flux500_compilation_median      6337    NaN     NaN NaN               NaN                   NaN          0.001895                                          NaN
+                A3_M_kg_yr_joint_p97.5_compilation_median     426.7    NaN     NaN NaN               NaN                   NaN         0.0001276                                          NaN
+                       A4b_qe_river_ug_g_world_average_PE    0.7793    NaN     NaN NaN             4.753                  41.3               NaN                                      PE 1.00
+                  A4b_qe_river_ug_g_compilation_median_PE     2.111    NaN     NaN NaN             12.88                 111.9               NaN                                      PE 1.00
+                       A4b_qe_river_ug_g_world_average_PP     3.299    NaN     NaN NaN             20.12                 174.8               NaN                                      PP 1.00
+                  A4b_qe_river_ug_g_compilation_median_PP     8.937    NaN     NaN NaN             54.51                 473.6               NaN                                      PP 1.00
+         A4b_qe_river_ug_g_world_average_PE/PP 50:50 (R1)     2.039    NaN     NaN NaN             12.44                 108.1               NaN                             PP 0.50; PE 0.50
+    A4b_qe_river_ug_g_compilation_median_PE/PP 50:50 (R1)     5.524    NaN     NaN NaN              33.7                 292.8               NaN                             PP 0.50; PE 0.50
+        A4b_qe_river_ug_g_world_average_field-record mean     2.178    NaN     NaN NaN             13.29                 115.5               NaN PA 0.00; PE 0.26; PET 0.21; PP 0.44; PS 0.09
+   A4b_qe_river_ug_g_compilation_median_field-record mean     5.902    NaN     NaN NaN                36                 312.8               NaN PA 0.00; PE 0.26; PET 0.21; PP 0.44; PS 0.09
