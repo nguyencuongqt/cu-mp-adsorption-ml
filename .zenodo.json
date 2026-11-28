@@ -1,7 +1,8 @@
 {
   "title": "Code, data and web application for: From laboratory isotherms to rivers: machine learning prediction of copper adsorption on microplastics, field scaling and LLM-assisted explanation",
   "upload_type": "software",
-  "description": "<p>Curated literature dataset (961 laboratory observations from 32 studies; field records of Cu on riverine microplastics with paired water Cu), Python workflow and result tables for the study-grouped validation of machine-learning and isotherm-form models of Cu adsorption on microplastics, the empirical field-to-laboratory ratio, river-scale and global estimates, and the evaluation of an LLM explanation system (rule-based, retrieval and retrieval + knowledge graph; LLM judges and expert scores). Includes the Streamlit web application (src/ui/app.py). Full-text articles and the retrieval index derived from them are not included because they cannot be redistributed.</p>",
+  "description": "<p>Curated literature dataset (961 laboratory observations from 32 studies; field records of Cu on riverine microplastics with paired water Cu), Python workflow and result tables for the study-grouped validation of machine-learning and isotherm-form models of Cu adsorption on microplastics, the empirical field-to-laboratory ratio, river-scale and global estimates, and the evaluation of an LLM explanation system (rule-based, retrieval and retrieval + knowledge graph; LLM judges and expert scores). Includes the Streamlit web application (src/ui/app.py). Full-text articles and the retrieval index derived from them are not included because they cannot be redistributed.</p><p>Version v2.1.0 (second revision of ENVPOL-D-26-10175) adds the post hoc sensitivity analyses of the scale-up and the within-study aging comparison (scripts/r2_*.py, outputs/reports/r2_*.csv; SI Text S2, Text S3, Tables S15 and S16).</p>",
+  "version": "v2.1.0",
   "creators": [
     {
       "name": "Bui, Vu Khac Hoang",
